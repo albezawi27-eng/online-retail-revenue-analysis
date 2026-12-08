@@ -26,23 +26,23 @@ Every relationship that looked obvious was then tested by splitting the data ins
 
 *1. Half of the customer-attributable money comes from 259 accounts.* Of the 5,878 customers who bought at all, the top 259 (4.41%) carry 50% of the £17,743,429 of sales that can be attributed to a customer, and 1,353 of them carry 80%. The top 1%, 59 accounts, carry 31.94%; the top 20% carry 77.26%. The single largest account bought £608,821.65 over 145 invoices, 2.90% of all sales in the period. The ten largest accounts together carry 15.93%.
 
-![Cumulative share of customer-attributable revenue by share of accounts](charts/01_customer_concentration.png)
+![Cumulative share of customer-attributable revenue by share of accounts](charts/01_customer_concentration.jpeg)
 
 *2. Buying once is the norm in count, not in money.* 1,623 customers (27.61%) placed a single order and carry 3.20% of revenue. At the other end, 140 accounts (2.38%) placed 31 or more orders and carry 34.85%. Counted by months rather than orders, the 395 customers who bought in 13 or more different months are 6.72% of the base and 48.26% of the money.
 
 *3. And the ones who come back do come back.* Of the 4,266 customers whose first order fell between December 2009 and November 2010, 46.67% ordered again within three months, 61.58% within six and 73.75% within twelve. The month-by-month rate does not decay: it runs between 19.7% and 25.8% every month of the year, and by month 12 it is 22.69%, higher than month 9. This is a trade supplier with a standing customer base; the same measure on the Olist marketplace in the first project came to 0.48%.
 
-![Share of the cohort that ordered again, by months after the first order](charts/02_cohort_return.png)
+![Share of the cohort that ordered again, by months after the first order](charts/02_cohort_return.jpeg)
 
 *4. Products are concentrated too, on their own base.* The 4,731 products split £20,111,937 of product sales: the top 10 carry 8.05%, the top 50 carry 19.60%, the top 20% carry 78.23%, and 282 products (5.96%) reach half. The best seller, a three-tier cake stand, took £344,563, 1.71% of product sales. These figures are on product lines only, a different base from the customer figures above, so the two are not ranked against each other.
 
 *5. £1.53M came back, but more than half of it was never a product return.* £1,526,667.86 was credited on 8,291 credit notes, 7.28% of £20,972,968 of sales. Only 47.60% of that sits on product codes. The rest is on 14 service and adjustment codes: manual adjustments £423,513, Amazon fees £294,773, bank charges £36,097, postage £15,256, discounts £13,882, samples £6,203, commission £7,933. On product codes alone the credit rate is 3.61%, and £245,949 of that is two orders cancelled minutes after they were raised: 74,215 storage jars reversed 16 minutes later, and 80,995 paper-craft kits reversed 12 minutes later. Take those two out and product returns are 2.42%.
 
-![What the £1.53M credited back actually is](charts/03_credits_split.png)
+![What the £1.53M credited back actually is](charts/03_credits_split.jpeg)
 
 *6. What does come back comes back fast, and it is spread evenly across account sizes.* Of the credited value on product codes where the same customer had bought the same product before, 46.87% lands within seven days of that sale, 21.18% within 8 to 30 days, and 1.65% after 180 days. 6.39% has no earlier sale of that product to that customer at all. Return rate stays inside a narrow band at every size: 2.38%, 2.12%, 2.30%, 2.47% and 2.86% across the five quintiles of accounts by revenue, smallest first. That is a drift of 0.74 points between the second quintile and the largest, not the multiples you would expect if the biggest accounts were where the returns come from. And returns do not simply track sales: the top decile of products by units sold credits 2.12% of its value, the bottom decile 7.34%.
 
-![Product credit rate by account size](charts/04_returns_by_account_size.png)
+![Product credit rate by account size](charts/04_returns_by_account_size.jpeg)
 
 *7. The high country rates are one account each.* The UK is 92.12% of lines and 85.70% of product sales, crediting 3.72%; the rest of the world is 2.95%. Spain looks like 13.14%, but one account is 95% of its credits and without it Spain is 0.72%. France 5.61% becomes 1.63%, Denmark 5.93% becomes 1.21%, Sweden 2.29% becomes 0.52%, and the Netherlands' 0.67% is 96% one account. Across the eleven countries with more than £50,000 of product sales, the high rates are individual accounts rather than a country pattern.
 
